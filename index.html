@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ann's Restaurant and Bar | Continental Dining &amp; Cocktail Bar in New Haven, Enugu</title>
+  <meta name="description" content="Ann's Restaurant and Bar at 5b Nnaji Street, New Haven, Enugu. Continental &amp; Nigerian dining, poolside patio, signature cocktails, and direct WhatsApp table reservations.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="preview-strip" role="note">
+    <span>Sample Website · Prepared for <strong>Ann's Restaurant and Bar</strong></span>
+    <span class="preview-strip-right">
+      <span id="enugu-clock" aria-label="Local time in Enugu">Enugu, WAT</span>
+      <a href="#reserve">Reserve a table →</a>
+    </span>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Ann's Restaurant and Bar home">
+        <span class="brand-name">Ann's</span>
+        <span class="brand-sub">Restaurant &amp; Bar</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#gallery">Gallery</a>
+        <a href="#menu">Menu &amp; Order</a>
+        <a href="#location">Hours &amp; Map</a>
+        <button type="button" class="nav-qr-btn" id="open-qr-btn">Table QR</button>
+        <a class="nav-cta" href="#reserve">Reserve</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Warm Editorial Bistro Hero -->
+    <section class="hero" aria-label="Introduction">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">
+            <span>New Haven, Enugu</span>
+            <span class="sep" aria-hidden="true">/</span>
+            <span>4.4★ · 296 Google Reviews</span>
+          </p>
+          <h1>Continental dining, <em>signature cocktails</em>, and serene evenings in New Haven.</h1>
+          <p class="hero-lead">High glass walls, warm blues in the afternoon, and poolside cocktails after dark at 5b Nnaji Street. Browse the menu, pre-order, or reserve your table straight on WhatsApp.</p>
+          <div class="hero-actions">
+            <a class="btn-wine" href="#reserve">Reserve a Table</a>
+            <a class="btn-outline" href="#menu">Explore Menu &amp; Cart</a>
+          </div>
+
+          <dl class="hero-facts">
+            <div>
+              <dt>Opening Hours</dt>
+              <dd>Tue to Sun · 12 PM to 12 AM</dd>
+            </div>
+            <div>
+              <dt>Typical Spend</dt>
+              <dd>₦10k to ₦60k / guest</dd>
+            </div>
+            <div>
+              <dt>Direct Line</dt>
+              <dd><a href="tel:+2348169311275">0816 931 1275</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Interactive Dish & Space Showcase Card -->
+        <aside class="showcase-card" aria-label="Explore Ann's highlights">
+          <div class="showcase-tabs" id="highlight-tabs" role="tablist" aria-label="Venue highlights"></div>
+
+          <button type="button" class="showcase-photo-btn" id="highlight-photo-btn" aria-label="Expand photograph">
+            <img id="highlight-photo" src="photos/steak-board.jpg" alt="Grilled steak and chops board at Ann's Restaurant and Bar" loading="eager">
+            <span class="photo-chip" id="highlight-badge">Kitchen Favorite</span>
+            <span class="expand-chip">Tap to expand</span>
+          </button>
+
+          <div class="showcase-body">
+            <h2 id="highlight-title">Grilled Steak &amp; Chops Board</h2>
+            <p id="highlight-note"></p>
+            <div class="showcase-foot">
+              <span id="highlight-detail"></span>
+              <a href="#gallery">All 6 real photos →</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Real Venue & Food Photography Strip -->
+    <section class="section section--tinted" id="gallery" aria-label="Venue and food photography">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Real Photography · 5b Nnaji Street</p>
+            <h2>From timber grill boards to <em>poolside nights</em>.</h2>
+          </div>
+          <p class="section-sub">Tap any photograph to open the full-screen viewer. Every shot below is real photography from Ann's Restaurant and Bar in New Haven.</p>
+        </div>
+
+        <div class="gallery-mosaic" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Continental & Bar Menu + Live WhatsApp Order Cart -->
+    <section class="section" id="menu" aria-label="Interactive menu and WhatsApp order builder">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Interactive Menu Preview</p>
+            <h2>Kitchen, Boards &amp; <em>Cocktail Bar</em></h2>
+          </div>
+          <p class="section-sub">Sample preview rates shown. Search dishes, add items to your draft, and send a clean itemized order directly to WhatsApp.</p>
+        </div>
+
+        <div class="menu-toolbar">
+          <div class="category-bar" id="menu-tabs" role="tablist" aria-label="Menu categories"></div>
+          <div class="menu-search-wrap">
+            <label for="menu-search" class="sr-only">Search menu</label>
+            <input id="menu-search" type="search" placeholder="Search caribbean rice, steak, margarita..." autocomplete="off">
+            <button type="button" class="btn-outline btn-sm" id="menu-qr-trigger">Table QR</button>
+          </div>
+        </div>
+
+        <div class="menu-grid">
+          <div class="menu-list" id="menu-list" role="tabpanel"></div>
+
+          <aside class="cart-card" id="order-cart" aria-label="Order summary">
+            <div class="cart-head">
+              <h3>Your Order Draft</h3>
+              <button type="button" class="text-btn" id="order-clear-btn">Clear all</button>
+            </div>
+            <p class="cart-hint">Sends your itemized order straight to Ann's on WhatsApp (<strong>0816 931 1275</strong>).</p>
+
+            <p class="cart-empty" id="cart-empty">Tap <strong>+</strong> on any dish or cocktail to start an order draft.</p>
+            <ul class="cart-items" id="cart-items" hidden></ul>
+
+            <div class="cart-total-row">
+              <span>Estimated Total (Sample)</span>
+              <span class="cart-total-amount" id="cart-total">₦0</span>
+            </div>
+
+            <div class="field">
+              <label for="order-type">Order type / Enugu area</label>
+              <select id="order-type">
+                <option value="Dine-in table pre-order">Dine-in table pre-order</option>
+                <option value="Takeaway pickup at 5b Nnaji St">Takeaway pickup (New Haven)</option>
+                <option value="Delivery to New Haven / Independence Layout">Delivery: New Haven / Independence Layout</option>
+                <option value="Delivery to Enugu GRA / Achara Layout / Trans-Ekulu">Delivery: GRA / Achara Layout / Trans-Ekulu</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="order-name">Your name (optional)</label>
+              <input id="order-name" type="text" placeholder="e.g. Adaobi Eze" maxlength="60">
+            </div>
+
+            <div class="btn-row">
+              <button type="button" class="btn-wine btn-full" id="order-send-btn">Send Order on WhatsApp</button>
+              <button type="button" class="btn-outline btn-full" id="order-copy-btn">Copy Summary</button>
+            </div>
+            <p class="status-msg" id="order-status" aria-live="polite"></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Table Reservation & Birthday Celebration Planner -->
+    <section class="section section--tinted" id="reserve" aria-label="Table reservation and birthday celebrations">
+      <div class="container reserve-grid">
+        <div class="reserve-copy">
+          <p class="kicker">Direct WhatsApp Bookings</p>
+          <h2>Book a quiet dinner or a <em>birthday celebration</em> in seconds.</h2>
+          <p class="reserve-lead">Known across New Haven for serene ambience, attentive staff, and memorable birthday nights. Pick your seating, date, and celebration details, and send a structured booking straight to 0816 931 1275.</p>
+
+          <ul class="perk-list">
+            <li>
+              <strong>Three distinct atmospheres</strong>
+              <span>Glass-walled indoor dining, backlit cocktail bar seating, or the illuminated poolside courtyard.</span>
+            </li>
+            <li>
+              <strong>Zero online payment friction</strong>
+              <span>No card details taken on this preview. Availability is confirmed directly by Ann's team on WhatsApp; cards and NFC are accepted in-house.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="booking-panel">
+          <div class="mode-toggle" role="group" aria-label="Reservation type">
+            <button type="button" class="mode-btn" id="mode-table" aria-pressed="true">Table Booking</button>
+            <button type="button" class="mode-btn" id="mode-party" aria-pressed="false">Birthday / Group</button>
+          </div>
+
+          <div class="field">
+            <label for="booking-space">Preferred seating</label>
+            <select id="booking-space"></select>
+          </div>
+
+          <div class="field-pair">
+            <div class="field">
+              <label for="booking-date">Preferred date</label>
+              <input id="booking-date" type="date">
+            </div>
+            <div class="field">
+              <label for="booking-time">Arrival time</label>
+              <input id="booking-time" type="time" value="19:00">
+            </div>
+          </div>
+
+          <!-- Celebration Planner (shown in Birthday / Group mode) -->
+          <div class="party-planner" id="party-planner" hidden>
+            <div class="planner-head">
+              <label for="party-slider">Group size: <strong id="party-slider-val">12</strong> guests</label>
+              <span class="seating-badge" id="seating-rec">Long Celebration Table</span>
+            </div>
+            <input id="party-slider" type="range" min="6" max="40" step="2" value="12">
+
+            <p class="addons-label">Optional celebration touches:</p>
+            <div class="addons-grid" id="party-addons"></div>
+          </div>
+
+          <div class="field-pair">
+            <div class="field" id="guests-field-wrap">
+              <label for="booking-guests">Guests</label>
+              <input id="booking-guests" type="number" min="1" max="40" value="2">
+            </div>
+            <div class="field">
+              <label for="booking-name">Your name</label>
+              <input id="booking-name" type="text" placeholder="e.g. Kenechukwu Obi" maxlength="60">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="booking-notes">Occasion or notes (optional)</label>
+            <textarea id="booking-notes" placeholder="e.g. Anniversary dinner by the glass wall, or birthday table by the pool" maxlength="240"></textarea>
+          </div>
+
+          <div class="draft-box">
+            <span class="draft-label">Live WhatsApp Booking Draft</span>
+            <pre id="booking-summary"></pre>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn-wine btn-full" id="booking-send-btn">Send Booking on WhatsApp</button>
+            <button type="button" class="btn-outline" id="booking-copy-btn">Copy</button>
+          </div>
+          <p class="status-msg" id="booking-status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours, Parking & New Haven Location -->
+    <section class="section" id="location" aria-label="Hours and directions">
+      <div class="container location-grid">
+        <div>
+          <p class="kicker">Visit New Haven</p>
+          <h2>5b Nnaji Street, <em>New Haven</em>, Enugu</h2>
+          <p class="location-meta">Plus Code: <strong>FG4F+QC, Enugu 400102</strong> · Free on-site parking lot and street parking. Credit, debit, and NFC payments accepted.</p>
+          <div class="location-actions">
+            <a class="btn-wine" href="https://www.google.com/maps/search/?api=1&query=Ann%27s+Restaurant+and+Bar+5b+Nnaji+St+New+Haven+Enugu" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+            <a class="btn-outline" href="tel:+2348169311275">Call 0816 931 1275</a>
+          </div>
+        </div>
+
+        <dl class="hours-card">
+          <div>
+            <dt>Tuesday to Sunday</dt>
+            <dd>12:00 PM to 12:00 AM</dd>
+          </div>
+          <div>
+            <dt>Monday</dt>
+            <dd>4:00 AM to 12:00 AM</dd>
+          </div>
+          <div>
+            <dt>Services</dt>
+            <dd>Dine-in · Takeaway · Outdoor Poolside · Bar</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Mobile Cart Bar -->
+  <div class="mobile-cart-bar" id="mobile-cart-bar" hidden>
+    <div class="mobile-cart-info">
+      <span id="mobile-cart-count">1 item</span>
+      <strong id="mobile-cart-total">₦16,500</strong>
+    </div>
+    <a class="btn-wine btn-sm" href="#order-cart">Review &amp; Send →</a>
+  </div>
+
+  <!-- Full-Screen Photo Lightbox -->
+  <div class="modal-backdrop" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Venue photo viewer">
+    <div class="lightbox-shell">
+      <div class="lightbox-top">
+        <span id="lightbox-counter">1 / 6</span>
+        <button type="button" class="icon-close" id="lightbox-close" aria-label="Close photo viewer">✕</button>
+      </div>
+      <div class="lightbox-media">
+        <button type="button" class="lightbox-nav" id="lightbox-prev" aria-label="Previous photo">‹</button>
+        <img id="lightbox-img" src="" alt="">
+        <button type="button" class="lightbox-nav" id="lightbox-next" aria-label="Next photo">›</button>
+      </div>
+      <div class="lightbox-caption">
+        <strong id="lightbox-title"></strong>
+        <p id="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Self-Hosted Offline Table QR Modal -->
+  <div class="modal-backdrop" id="qr-modal" hidden role="dialog" aria-modal="true" aria-label="Table QR code preview">
+    <div class="qr-card-shell">
+      <div class="lightbox-top">
+        <span class="kicker" style="margin:0;">Dine-In Table Tent Preview</span>
+        <button type="button" class="icon-close" id="qr-close" aria-label="Close QR preview">✕</button>
+      </div>
+      <div class="qr-card-body">
+        <h3>Ann's Restaurant &amp; Bar</h3>
+        <p>Scan with any phone camera to browse our Continental &amp; Cocktail Menu and send orders straight to our staff on WhatsApp.</p>
+        <div class="qr-frame">
+          <img src="table-qr.svg" alt="Scannable QR code linking to Ann's Restaurant and Bar menu" width="210" height="210">
+        </div>
+        <p class="qr-url">anns-restaurant-enugu.vercel.app/#menu</p>
+        <div class="btn-row" style="justify-content:center;">
+          <button type="button" class="btn-wine btn-sm" id="qr-print-btn">Print Table Card</button>
+          <button type="button" class="btn-outline btn-sm" id="qr-copy-link">Copy Menu Link</button>
+        </div>
+        <p class="status-msg" id="qr-status" aria-live="polite" style="text-align:center;"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Ann's Restaurant and Bar</strong>
+        <span> · 5b Nnaji Street, New Haven, Enugu 400102</span>
+      </div>
+      <div class="footer-right">
+        <span>Sample website preview · Ready for custom domain</span>
+        <a href="#top">Top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
